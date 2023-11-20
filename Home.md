@@ -45,12 +45,34 @@ video link: https://www.youtube.com/watch?v=HvO2WSfZKDU
   Tap Install and the app will be installed.
 
 # Research Setup
+## General Usage Flow
+- User wear headset
+- User wear watch
+- Open app
+- User enter their name by using controller in first welcome scene
+- Moderator press start at the watch when user press start in headset
+- User flip their left hand will call out menu panel
+- User use their right hand to click on button to change scene and change instruments
+- User look around and data will automatic saved to cloud
+- Moderator can check data at "https://cricel.github.io/"
+- 
+
 ## Moderator Setup
 ### VR Headset
 - Moderator wear the headset and set up quest 2 for casting mode
 - Open the "InnerScape" software on the bottom right for user 
+- Use "alcohol wipes" to clean up the lens and border of headset after every use
 ### Data Monitor
 - Moderator open the "https://cricel.github.io/" link to monitor if data is coming.
 ### Samsung Watch
 - Click on the **InnerScape** icon on watch to open up the app
+
+## User Setup
+### VR headset
+- Wear headset and adjust its position to be most comfortable
+- Use controller to enter username in the inputbox
+- Click on login button
+- Wait for Moderator to click on start on the watch
+- Once user enter the next scene, User will able to flip the left hand to call out the menu and select using right hand
+### 
 
